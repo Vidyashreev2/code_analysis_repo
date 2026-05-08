@@ -50,9 +50,9 @@ USER node
 # The web UI defaults to http://localhost:4747 — keep that contract.
 ENV GITNEXUS_HOME=/data/gitnexus \
     NODE_ENV=production \
-    PORT=4747
+    PORT=4740
 
-EXPOSE 4747
+EXPOSE 4740
 
 # Bind to 0.0.0.0 so the server is reachable from the host's mapped port.
-CMD ["node", "gitnexus/dist/cli/index.js", "serve", "--host", "0.0.0.0", "--port", "4747"]
+CMD ["node", "gitnexus/dist/cli/index.js", "serve", "--host", "0.0.0.0", "--port", "4740"]

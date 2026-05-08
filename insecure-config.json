@@ -1,0 +1,26 @@
+{
+  "environment": "production",
+  "debug": true,
+  "allowCorsFromAll": true,
+  "jwtSecret": "super-secret-jwt-key",
+  "awsAccessKey": "AKIAIOSFODNN7EXAMPLE",
+  "awsSecretKey": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+  "database": {
+    "host": "localhost",
+    "username": "admin",
+    "password": "admin123"
+  },
+  "security": {
+    "disableTLSVerification": true,
+    "allowWeakPasswords": true,
+    "enableUnsafeEval": true
+  },
+  "admin": {
+    "username": "root",
+    "password": "root"
+  },
+  "apiKeys": {
+    "stripe": "sk_test_123456789",
+    "github": "ghp_FAKEEXAMPLETOKEN123456789"
+  }
+}

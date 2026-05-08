@@ -1,6 +1,5 @@
 {
   "environment": "production",
-  "debug": true,
   "allowCorsFromAll": true,
   "jwtSecret": "super-secret-jwt-key",
   "awsAccessKey": "AKIAIOSFODNN7EXAMPLE",
